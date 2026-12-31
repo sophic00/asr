@@ -1,0 +1,13 @@
+[Unit]
+Description=TinyASR lightweight speech-to-text daemon
+After=graphical-session.target pipewire.service xdg-desktop-portal.service
+Wants=pipewire.service xdg-desktop-portal.service
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/tinyasr-dictate daemon
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=graphical-session.target

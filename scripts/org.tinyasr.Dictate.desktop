@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=TinyASR Dictate
+Comment=Lightweight speech-to-text dictation daemon
+Exec=/home/vaibhav/.local/bin/tinyasr-dictate daemon
+Icon=audio-input-microphone
+Terminal=false
+NoDisplay=true
+Categories=Utility;Audio;
